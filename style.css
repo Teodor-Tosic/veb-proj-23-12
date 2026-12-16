@@ -1,0 +1,231 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Playfair Display";
+}
+
+.playfair-display-font {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+:root {
+    /* boje */
+    --color-1: #654D3E;
+    --color-2: #8D9059;
+    --color-3: #C5C598;
+    --color-4: #F5EECD;
+    --button-hover: #4D3A2F;
+
+    /*sirina diva*/
+    --small-div: 800px;
+    --medium-div: 1000px;
+    --large-div: 1200px;
+
+    /* velicina fonta */
+    --small-text: 20px;
+    --medium-text: 30px;
+    --large-text: 40px;
+}
+
+body {
+    background-color: var(--color-2);
+}
+
+header {
+    display: flex;
+    background-color: var(--color-1);
+    color: var(--color-4);
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.levo {
+    margin-right: auto;
+}
+
+.desno {
+    margin-left: auto;
+}
+
+header a {
+    font-size: var(--medium-text);
+    text-decoration: none;
+    cursor: pointer;
+    padding-left: 7px;
+    color: var(--color-4);
+}
+
+header a:hover {
+    color: var(--color-3);
+}
+
+.hero {
+    width: var(--medium-div);
+    margin: auto;
+    text-align: center;
+    font-size: var(--medium-text);
+    color: var(--color-4);
+    padding: 30px;
+}
+
+.onama {
+    width: var(--large-div);
+    margin: auto;
+    text-align: center;
+    background-color: var(--color-3);
+    border-radius: 10px;
+    border: 2px solid var(--color-1);
+    padding: 10px;
+}
+
+.onama p {
+    font-size: var(--medium-text);
+    color: var(--color-1);
+}
+
+footer {
+    background-color: var(--color-1);
+    color: var(--color-4);
+    text-align: center;
+    padding: 15px;
+    font-size: var(--small-text);
+}
+
+.forma {
+    display: flex;
+    flex-direction: column;
+    width: var(--small-div);
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 95px;
+}
+
+.forma ::placeholder {
+    color: var(--color-1);
+    font-size: var(--medium-text);
+}
+
+.forma input,
+textarea {
+    margin-top: 20px;
+    font-size: var(--medium-text);
+    padding: 20px;
+    background-color: var(--color-3);
+    border-radius: 10px;
+    border: none;
+}
+
+#formaButton {
+    margin-top: 30px;
+    padding: 20px;
+    border: none;
+    background-color: var(--color-1);
+    color: var(--color-4);
+    margin-bottom: 85px;
+}
+
+#formaButton:hover {
+    background-color: var(--button-hover);
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    width: var(--large-div);
+    margin: auto;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.card img {
+    max-width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    border: 5px solid var(--color-1);
+}
+
+.card {
+    color: var(--color-4);
+    width: 400px;
+    font-size: var(--small-text);
+}
+
+#servisP {
+    color: var(--color-4);
+    text-align: center;
+    font-size: var(--medium-text);
+}
+
+#servisS a {
+    color: var(--color-4);
+    text-decoration: none;
+}
+
+.mapa {
+    width: var(--medium-div);
+    color: var(--color-4);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    font-size: var(--medium-text);
+}
+
+iframe {
+    border: 5px solid var(--color-1);
+    border-radius: 10px;
+}
+
+@media screen and (max-width:768px) {
+    :root {
+        --small-text: 13px;
+        --medium-text: 20px;
+        --large-text: 30px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card img {
+        max-width: calc(100% - 10px);
+        object-fit: cover;
+    }
+
+    iframe {
+        max-width: calc(100% - 10px);
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .levo,
+    .desno {
+        margin: 0;
+    }
+
+    .onama,
+    .hero,
+    .container,
+    .mapa,
+    .forma {
+        width: calc(100% - 40px);
+    }
+
+    .hero {
+        padding: 30px;
+    }
+}

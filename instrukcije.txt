@@ -1,0 +1,7 @@
+Sajt kao onedotsupport
+Temu biram sam
+Treba da ima header, nav, hero, about, servisi, kontakt, footer, formu, moze sa vise html ne mora
+Za 23.12.26
+Na netlify da se stavi
+Responzivnost mora
+Javascript da se iz forme prebaci u konzolu
